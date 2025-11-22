@@ -1,0 +1,489 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Myra"
+    },
+    {
+      "id": "2",
+      "name": "Marguerite Reynolds"
+    },
+    {
+      "id": "3",
+      "name": "Elsie Price"
+    },
+    {
+      "id": "4",
+      "name": "Harold Strosin"
+    },
+    {
+      "id": "5",
+      "name": "Blake Schmitt"
+    },
+    {
+      "id": "6",
+      "name": "Mrs.June Rolfson"
+    }
+  ],
+  "albums": [
+    {
+      "id": "10",
+      "title": "Hiking Trip",
+      "userId": 1
+    },
+    {
+      "id": "90e0",
+      "title": "Modern Granite Shirt"
+    },
+    {
+      "id": "12c5",
+      "title": "Ergonomic Aluminum Keyboard"
+    },
+    {
+      "id": "b878",
+      "title": "Ergonomic Wooden Chicken"
+    },
+    {
+      "id": "b749",
+      "title": "Elegant Gold Tuna"
+    },
+    {
+      "id": "8a9c",
+      "title": "Practical Cotton Fish"
+    },
+    {
+      "id": "198b",
+      "title": "Unbranded Bronze Shirt"
+    },
+    {
+      "id": "5197",
+      "title": "Fresh Granite Chair"
+    },
+    {
+      "id": "9f82",
+      "title": "Fresh Silk Sausages"
+    },
+    {
+      "id": "5cf7",
+      "title": "Frozen Marble Cheese"
+    },
+    {
+      "id": "6306",
+      "title": "Licensed Gold Hat"
+    },
+    {
+      "id": "1628",
+      "title": "Sleek Concrete Hat"
+    },
+    {
+      "id": "655f",
+      "title": "Modern Wooden Tuna"
+    },
+    {
+      "id": "27f6",
+      "title": "Elegant Marble Salad"
+    },
+    {
+      "id": "db8a",
+      "title": "Recycled Steel Shoes"
+    },
+    {
+      "id": "6f7c",
+      "title": "Recycled Concrete Towels"
+    },
+    {
+      "id": "f595",
+      "title": "Intelligent Cotton Salad"
+    },
+    {
+      "id": "233c",
+      "title": "Rustic Plastic Sausages"
+    },
+    {
+      "id": "26b0",
+      "title": "Fresh Bamboo Gloves"
+    },
+    {
+      "id": "fd15",
+      "title": "Handmade Ceramic Pizza"
+    },
+    {
+      "id": "f3ed",
+      "title": "Tasty Gold Bacon"
+    },
+    {
+      "id": "c7de",
+      "title": "Soft Ceramic Table"
+    },
+    {
+      "id": "c0a9",
+      "title": "Fantastic Granite Sausages"
+    },
+    {
+      "id": "4f91",
+      "title": "Awesome Granite Shoes"
+    },
+    {
+      "id": "4ff2",
+      "title": "Incredible Wooden Sausages"
+    },
+    {
+      "id": "2504",
+      "title": "Elegant Wooden Cheese"
+    },
+    {
+      "id": "190d",
+      "title": "Recycled Bamboo Shoes"
+    },
+    {
+      "id": "0398",
+      "title": "Handcrafted Rubber Chicken"
+    },
+    {
+      "id": "77f4",
+      "title": "Small Cotton Bacon"
+    },
+    {
+      "id": "54ca",
+      "title": "Handmade Gold Table"
+    },
+    {
+      "id": "fa44",
+      "title": "Handmade Bronze Car"
+    },
+    {
+      "id": "1784",
+      "title": "Modern Cotton Table"
+    },
+    {
+      "id": "dc88",
+      "title": "Practical Gold Mouse"
+    },
+    {
+      "id": "051e",
+      "title": "Fantastic Bronze Cheese"
+    },
+    {
+      "id": "3d59",
+      "title": "Refined Bamboo Cheese"
+    },
+    {
+      "id": "2359",
+      "title": "Frozen Metal Bacon"
+    },
+    {
+      "id": "88ad",
+      "title": "Soft Granite Mouse"
+    },
+    {
+      "id": "6e62",
+      "title": "Unbranded Metal Mouse"
+    },
+    {
+      "id": "7296",
+      "title": "Ergonomic Cotton Computer"
+    },
+    {
+      "id": "07c0",
+      "title": "Small Bamboo Chair"
+    },
+    {
+      "id": "35cc",
+      "title": "Unbranded Cotton Chicken"
+    },
+    {
+      "id": "50e8",
+      "title": "Intelligent Marble Shoes"
+    },
+    {
+      "id": "51da",
+      "title": "Awesome Bamboo Towels"
+    },
+    {
+      "id": "5a57",
+      "title": "Refined Metal Shirt"
+    },
+    {
+      "id": "b17c",
+      "title": "Frozen Silk Tuna"
+    },
+    {
+      "id": "961f",
+      "title": "Licensed Silk Soap"
+    },
+    {
+      "id": "d984",
+      "title": "Tasty Ceramic Ball"
+    },
+    {
+      "id": "830d",
+      "title": "Oriental Marble Tuna"
+    },
+    {
+      "id": "77a6",
+      "title": "Intelligent Gold Soap"
+    },
+    {
+      "id": "4d4e",
+      "title": "Rustic Concrete Bacon"
+    },
+    {
+      "id": "4e1c",
+      "title": "Electronic Granite Chicken"
+    },
+    {
+      "id": "4aef",
+      "title": "Small Bamboo Tuna"
+    },
+    {
+      "id": "e413",
+      "title": "Rustic Wooden Car"
+    },
+    {
+      "id": "ff19",
+      "title": "Fantastic Bamboo Pants"
+    }
+  ],
+  "photos": [
+    {
+      "id": "ffa5",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/16niQz/1034/319"
+    },
+    {
+      "id": "0f82",
+      "albumId": "90e0",
+      "url": "https://picsum.photos/seed/WDTANlTo/1821/2702"
+    },
+    {
+      "id": "cecf",
+      "albumId": "90e0",
+      "url": "https://picsum.photos/seed/rlZrx0/2628/1648"
+    },
+    {
+      "id": "2657",
+      "albumId": "90e0",
+      "url": "https://picsum.photos/seed/6LA5KViUME/1134/2078"
+    },
+    {
+      "id": "f90d",
+      "albumId": "90e0",
+      "url": "https://picsum.photos/seed/3pZEzrdQ8/3959/1627"
+    },
+    {
+      "id": "247f",
+      "albumId": "b878",
+      "url": "https://picsum.photos/seed/CCBWHD/916/2593"
+    },
+    {
+      "id": "007e",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/ygNc0/3479/2575?grayscale&blur=8"
+    },
+    {
+      "id": "d304",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/niIRZAjH/2207/3238?blur=3"
+    },
+    {
+      "id": "9cfd",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/wzzN4NsK/1070/2659?grayscale&blur=2"
+    },
+    {
+      "id": "6e67",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/P343f4vByP/79/3669?blur=1"
+    },
+    {
+      "id": "3714",
+      "albumId": "5197",
+      "url": "https://picsum.photos/seed/V04fR8BL3A/1615/2260?blur=5"
+    },
+    {
+      "id": "6361",
+      "albumId": "5197",
+      "url": "https://picsum.photos/seed/NoyW0/3481/135?grayscale&blur=5"
+    },
+    {
+      "id": "3834",
+      "albumId": "9f82",
+      "url": "https://picsum.photos/seed/wYTEodyNjQ/3711/3432?grayscale&blur=7"
+    },
+    {
+      "id": "c0d0",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/O5RaFMx/1122/1692?grayscale&blur=10"
+    },
+    {
+      "id": "d940",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/Xs6XeriO/666/1105?blur=3"
+    },
+    {
+      "id": "69fc",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/szyQryd/3649/1972?blur=10"
+    },
+    {
+      "id": "6e91",
+      "albumId": "90e0",
+      "url": "https://picsum.photos/seed/vuiNRH/814/1297?grayscale&blur=2"
+    },
+    {
+      "id": "ea34",
+      "albumId": "fd15",
+      "url": "https://picsum.photos/seed/qQBG8HawUk/2861/931?blur=3"
+    },
+    {
+      "id": "f442",
+      "albumId": "fd15",
+      "url": "https://picsum.photos/seed/zld3K6m/688/874?grayscale&blur=6"
+    },
+    {
+      "id": "3281",
+      "albumId": "f3ed",
+      "url": "https://picsum.photos/seed/wpOGi/1383/2256?grayscale&blur=5"
+    },
+    {
+      "id": "a96b",
+      "albumId": "fd15",
+      "url": "https://picsum.photos/seed/I7ch9X3j/2688/337"
+    },
+    {
+      "id": "fbb2",
+      "albumId": "fd15",
+      "url": "https://picsum.photos/seed/1GuBGx/3308/1860?blur=5"
+    },
+    {
+      "id": "17f9",
+      "albumId": "fd15",
+      "url": "https://picsum.photos/seed/I10AE8fi/3090/3336?grayscale&blur=10"
+    },
+    {
+      "id": "6704",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/2r62vUzk/1206/1666?grayscale&blur=2"
+    },
+    {
+      "id": "ea62",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/hvcFBamYi/300/300?grayscale"
+    },
+    {
+      "id": "a016",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/OyFoI/300/300?grayscale"
+    },
+    {
+      "id": "35de",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/2fBwDxhGhl/300/300?grayscale"
+    },
+    {
+      "id": "875a",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/EdChAVRo/300/300?grayscale"
+    },
+    {
+      "id": "4fcb",
+      "albumId": "10",
+      "url": "https://picsum.photos/seed/QD4KS/300/300?grayscale"
+    },
+    {
+      "id": "180a",
+      "albumId": "12c5",
+      "url": "https://picsum.photos/seed/XzYZ4XFH/300/300?grayscale"
+    },
+    {
+      "id": "bbae",
+      "albumId": "b878",
+      "url": "https://picsum.photos/seed/P8xyLpOSA/300/300?grayscale"
+    },
+    {
+      "id": "78a6",
+      "albumId": "fa44",
+      "url": "https://picsum.photos/seed/eqP6I85/300/300?grayscale"
+    },
+    {
+      "id": "e66d",
+      "albumId": "051e",
+      "url": "https://picsum.photos/seed/CRGGk/300/300?grayscale"
+    },
+    {
+      "id": "4c2b",
+      "albumId": "b749",
+      "url": "https://picsum.photos/seed/YuNfPMyV/300/300?grayscale"
+    },
+    {
+      "id": "78b4",
+      "albumId": "b749",
+      "url": "https://picsum.photos/seed/tBZZoUU/300/300?grayscale"
+    },
+    {
+      "id": "6e90",
+      "albumId": "b749",
+      "url": "https://picsum.photos/seed/HBrYWw8Oab/300/300?grayscale"
+    },
+    {
+      "id": "6a55",
+      "albumId": "b749",
+      "url": "https://picsum.photos/seed/1wzbG/300/300?grayscale"
+    },
+    {
+      "id": "4c75",
+      "albumId": "8a9c",
+      "url": "https://picsum.photos/seed/3heKw/300/300?grayscale"
+    },
+    {
+      "id": "cd68",
+      "albumId": "8a9c",
+      "url": "https://picsum.photos/seed/I9BSZxi7b/300/300?grayscale"
+    },
+    {
+      "id": "b2ac",
+      "albumId": "db8a",
+      "url": "https://picsum.photos/seed/Ji7R7djF/300/300?grayscale"
+    },
+    {
+      "id": "cf48",
+      "albumId": "f595",
+      "url": "https://picsum.photos/seed/SKW2wVofq/300/300?grayscale"
+    },
+    {
+      "id": "ad48",
+      "albumId": "3d59",
+      "url": "https://picsum.photos/seed/1QJdnGisN/300/300?grayscale"
+    },
+    {
+      "id": "5818",
+      "albumId": "3d59",
+      "url": "https://picsum.photos/seed/xPnJBJ/300/300?grayscale"
+    },
+    {
+      "id": "69da",
+      "albumId": "4d4e",
+      "url": "https://picsum.photos/seed/dXs9x/300/300?grayscale"
+    },
+    {
+      "id": "3b6f",
+      "albumId": "4d4e",
+      "url": "https://picsum.photos/seed/2bIAJld/300/300?grayscale"
+    },
+    {
+      "id": "3921",
+      "albumId": "9f82",
+      "url": "https://picsum.photos/seed/BlubH10wv/300/300?grayscale"
+    },
+    {
+      "id": "7e96",
+      "albumId": "198b",
+      "url": "https://picsum.photos/seed/POrztz/300/300?grayscale"
+    },
+    {
+      "id": "074b",
+      "albumId": "198b",
+      "url": "https://picsum.photos/seed/9g6oWlwNTr/300/300?grayscale"
+    }
+  ]
+}
